@@ -1,0 +1,55 @@
+{"items":[
+    {"key":"Comment Baldi.json start here","value":"COMMENT"},
+{"key":"Vfx_BAL_Event_BalloonFrenzy_1","value":"啊哦. 学校被气球淹没了!"},
+{"key":"Vfx_BAL_Event_BalloonFrenzy_2","value":"我们一起都需要尽力的去清理它们!"},
+
+    {"key":"Comment Editor.json start here","value":"COMMENT"},
+{"key":"Ed_Tool_room_zorp_Title","value":"Zorpster的房间"},
+{"key":"Ed_Tool_room_zorp_Desc","value":"没有特殊的属性. Zorpster送你去他的出生点."},
+
+{"key":"Ed_Tool_object_zorp_lavalamp_Title","value":"大的绿色熔岩灯"},
+{"key":"Ed_Tool_object_zorp_lavalamp_Desc","value":"被某外新人喜欢的绿色熔岩灯..."},
+
+{"key":"Ed_Tool_item_cottoncandy_Desc","value":"增加你的奔跑速度减慢你的步行速度, 并且你只要有耐力就会停止耐力恢复!"},
+{"key":"Ed_GameMode_BalloonMayhem","value":"气球混乱"},
+{"key":"Ed_GameMode_BalloonMayhem_Desc","value":"收集气球防止计时器归零! 连续收集可获得更多的时间!"},
+{"key":"Ed_RandomEvent_balloonfrenzy","value":"气球热潮\n气球会出现在学校周围, \n玩家和NPC必须把它们戳破避免被拘留!"},
+
+{"key":"Ed_Poster_Title_zorpster_poster","value":"Zorpster的海报"},
+{"key":"Ed_Poster_Desc_zorpster_poster","value":"Zorpster在校长室的海报."},
+
+    {"key":"Comment Items.json start here","value":"COMMENT"},
+{"key":"Itm_CottonCandy","value":"棉花糖"},
+{"key":"Desc_CottonCandy","value":"棉花糖\n吃口糖来让你更有劲跑得更快吧!\n当然前提是你还不累..."},
+
+    {"key":"Comment Other.json start here","value":"COMMENT"},
+{"key":"Sfx_InflateFrenzy","value":"[充气]"},
+{"key":"Vfx_PRI_NoNotBalloonPop","value":"学校里禁止戳气球!"},
+
+    {"key":"Comment Zorpster.json start here","value":"COMMENT"},
+{"key":"PST_PRI_Zorpster1","value":"Zorpster"},
+{"key":"PST_PRI_Zorpster2","value":"一个来自远在外星文明的交换生... 他喜在把人类抓到他们的实验室里欢研究!"},
+{"key":"Zorp_Correct1","value":"哈哈哈啊!"},
+{"key":"Zorp_Correct2","value":"哦! 我明白了!"},
+{"key":"Zorp_Correct3","value":"我懂了! 哈哈!"},
+{"key":"Zorp_Discover1","value":"嘿!"},
+{"key":"Zorp_Discover2","value":"哎 你想成为我的实验品吗?"},
+{"key":"Zorp_Done1","value":"真有趣... 但是没那么有趣. 你走吧."},
+{"key":"Zorp_Escape","value":"什么? 你怎么..?"},
+{"key":"Zorp_Jammed1","value":"不! 卡住了!"},
+{"key":"Zorp_Jammed2","value":"操! 卡住了!"},
+{"key":"Zorp_Jammed3","value":"这块布怎么他妈卡住了!"},
+{"key":"Zorp_Jammed4","value":"我的设备被这个死吗的物体卡住了!"},
+{"key":"Zorp_Lost1","value":"你去哪了?"},
+{"key":"Zorp_Lost2","value":"你, 好?"},
+{"key":"Zorp_Lost3","value":"如果你出来, 我不会用拖拉机光抓住你! (骗你的.)"},
+{"key":"Zorp_Wrong1","value":"哦! 嗯! 一个学科就是一个学科"},
+{"key":"Zorp_Wrong2","value":"不是我满意的人, 但我接受."},
+{"key":"Sfx_WeirdWahah", "value":"*奇怪的呜呜声*"},
+
+    {"key":"Comment ballonmayham.json fucking start here","value":"COMMENT"},
+{"key":"Men_MainDesc","value":"开始气球狂欢! 收集气球以防止计时器归零! 连续收集可以获得更多时间!"},
+{"key":"But_MainMode","value":"气球狂欢"}
+
+        
+]}

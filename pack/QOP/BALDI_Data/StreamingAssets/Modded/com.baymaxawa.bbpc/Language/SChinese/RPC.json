@@ -1,0 +1,100 @@
+{
+  "items": [
+    {
+      "key": "QOP_RPC_LOADING_MODS",
+      "value": "加载模组中"
+    },
+    {
+      "key": "QOP_RPC_PLAYING_PLUS",
+      "value": "正在游玩Baldi's Basics Plus"
+    },
+    {
+      "key": "QOP_RPC_PLAYING_PLUS_PAUSE",
+      "value": "正在游玩Baldi's Basics Plus (已暂停)"
+    },
+    {
+      "key": "QOP_RPC_LOADING_MODS_DESC",
+      "value": "加载模组中..."
+    },
+    {
+      "key": "QOP_RPC_SELECT_ACCOUNT",
+      "value": "选择账户"
+    },
+    {
+      "key": "QOP_RPC_MAIN_MENU",
+      "value": "在主页面
+    },
+    {
+      "key": "QOP_RPC_LEVEL_EDITOR",
+      "value": "在关卡编辑器"
+    },
+    {
+      "key": "QOP_RPC_CREATING_LEVEL",
+      "value": "制作帅气的关卡"
+    },
+    {
+      "key": "QOP_RPC_COLLECTING_NOTEBOOKS",
+      "value": "收集笔记本中"
+    },
+    {
+      "key": "QOP_RPC_CLOSING_ELEVATORS",
+      "value": "关闭电梯中"
+    },
+    {
+      "key": "QOP_RPC_EDITOR",
+      "value": "在编辑器中"
+    },
+    {
+      "key": "QOP_RPC_SEED",
+      "value": "种子: {0}"
+    },
+    {
+      "key": "QOP_RPC_NOTEBOOKS_PROGRESS",
+      "value": "收集笔记本中: {0}/{1}"
+    },
+    {
+      "key": "QOP_RPC_ELEVATORS_PROGRESS",
+      "value": "电梯关闭: {0}/{1}"
+    },
+    {
+      "key": "QOP_RPC_PITSTOP",
+      "value": "在商店"
+    },
+    {
+      "key": "QOP_RPC_YTPS",
+      "value": "积分: {0}"
+    },
+    {
+      "key": "QOP_RPC_ENDLESS_MODE",
+      "value": "正在游玩无尽模式"
+    },
+    {
+      "key": "QOP_RPC_NOTEBOOKS",
+      "value": "笔记本: {0}"
+    },
+    {
+      "key": "QOP_RPC_TUTORIAL",
+      "value": "正在游玩教程"
+    },
+    {
+      "key": "QOP_RPC_ELEVATOR_GO",
+      "value": "去电梯"
+    },
+    {
+      "key": "QOP_RPC_CAMPFIRE",
+      "value": "正在游玩篝火狂欢"
+    },
+    {
+      "key": "QOP_RPC_CAMPFIRE_SCORE",
+      "value": "分数: {0}"
+    },
+    {
+      "key": "QOP_RPC_CAMPFIRE_DESC",
+      "value": "正在守着篝火"
+    },
+    {
+      "key": "QOP_RPC_PICNIC",
+      "value": "正在游玩吃快餐"
+    }
+  ]
+}

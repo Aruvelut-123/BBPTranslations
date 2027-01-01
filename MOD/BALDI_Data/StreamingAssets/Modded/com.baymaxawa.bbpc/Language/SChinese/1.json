@@ -1,0 +1,153 @@
+{"items":[
+
+    {"key":"编辑器","value":"注释"},
+
+{"key":"EDITOR_Play_button","value":"游玩列表"},
+{"key":"EDITOR_Edit_button","value":"编辑"},
+
+{"key":"EDITOR_Full_button","value":"完整版"},
+{"key":"EDITOR_Compliant_button","value":"限制版"},
+{"key":"EDITOR_Rooms_button","value":"仅房间"},
+
+
+
+    {"key":"ModManager","value":"注释"},
+
+{"key":"MMg_ModManager","value":"模组管理器"},
+{"key":"MMg_Active","value":"启用"},
+{"key":"MMg_Reload","value":"<size=75%><b>重新加载</b></size>"},
+{"key":"MMg_Name","value":"名称: "},
+{"key":"MMg_Version","value":"版本: "},
+{"key":"MMg_If_See","value":"如果你看到了这行文字\n请切换上一个或下一个"},
+
+{"key":"MMg_Reload_Introduction","value":"从模组文件夹加载所有未加载的模组\n(有助于在不重启游戏的情况下启用模组)\n<color=red>不是很稳定, 可能至游戏崩溃</color>"},
+{"key":"MMg_Active_Introduction","value":"模组是否开启"},
+{"key":"MMg_Apply_Introduction","value":"保存更改"},
+
+
+    {"key":"Baldi_API","value":"注释"},
+
+{"key":"BAPI_MSG","value":"已修改的存档"},
+{"key":"BAPI_highscore","value":"已修改的\n最高纪录"},
+{"key":"BAPI_USEDMODS","value":"使用模组:"},
+{"key":"BAPI_NO_DATA","value":"无数据"},
+{"key":"BAPI_WARNING","value":"<b>警告!</b>\n"},
+{"key":"BAPI_DELWARN","value":"删除已保存的数据\n<i>不能</i>恢复\n你确定吗?"},
+{"key":"BAPI_TRANSFERWARN","value":"这将把游戏转移到此存档, 而不是复制它! 如果转移, 将无法用旧的模组加载此存档! 你确定吗?"},
+{"key":"BAPI_SEED","value":"种子: "},
+{"key":"BAPI_but_Delete","value":"删除"},
+{"key":"BAPI_but_ttcg","value":"转移到当前存档"},
+{"key":"BAPI_but_YES","value":"确定"},
+{"key":"BAPI_but_NO","value":"取消"},
+
+{"key":"BAPI_Mod_data_NoTag_Introduction","value":"无标签"},
+{"key":"BAPI_Mod_data_Tag_Introduction","value":"<b>标签: </b>"},
+
+{"key":"BAPI_loading","value":"加载中..."},
+{"key":"BAPI_Load_Invoking","value":"调用模组资源预加载中... ("},
+{"key":"BAPI_Load_Changing","value":"更改"},
+{"key":"BAPI_Load_Invokingpost","value":"调用模组资源后加载中... ("},
+{"key":"BAPI_Load_Done","value":"完成!"},
+
+
+    {"key":"PineDebug","value":"注释"},
+
+{"key":"but_npc","value":"角色"},
+{"key":"but_item","value":"物品"},
+{"key":"but_event","value":"事件"},
+{"key":"but_selfitem","value":"玩家设置"},
+{"key":"but_stupid","value":"愚蠢的伤亡"},
+{"key":"but_floor","value":"楼层"},
+
+{"key":"but_event_timeover","value":"时间到"},
+{"key":"but_event_mystery","value":"神秘房间"},
+{"key":"but_event_gravity","value":"重力"},
+{"key":"but_event_snap","value":"断裂"},
+{"key":"but_event_balder","value":"岩石"},
+{"key":"but_event_party","value":"派对"},
+{"key":"but_event_shuffle","value":"学校参观"},
+{"key":"but_event_fog","value":"烟雾"},
+{"key":"but_event_test","value":"测试门"},
+{"key":"but_event_flood","value":"洪水"},
+
+{"key":"but_player_noclip","value":"穿墙"},
+{"key":"but_player_trigger","value":"玩家的触发器"},
+{"key":"but_player_anti","value":"反死亡Baldi"},
+{"key":"but_player_3D","value":"3d视角"},
+{"key":"but_player_speed","value":"玩家速度"},
+{"key":"but_player_NOITEM","value":"无限物品"},
+{"key":"but_player_citem","value":"清除物品栏"},
+{"key":"but_player_Map","value":"填满地图"},
+{"key":"but_player_setlives","value":"设置生命数"},
+{"key":"but_player_notebooks","value":"添加笔记本"},
+{"key":"player_NOTE","value":"笔记"},
+
+{"key":"but_stupid_NOL","value":"让所有pomp生气"},
+{"key":"but_stupid_drr","value":"让所有Dr.reflexes生气"},
+{"key":"but_stupid_Windows","value":"打碎所有窗户"},
+{"key":"but_stupid_Crafters","value":"让所有Crafters嫉妒"},
+
+{"key":"floors_seed","value":"随机化种子"},
+
+{"key":"option","value":"PineDebug\n设置"},
+{"key":"option_pause","value":"在使用PineDebug时暂停游戏"},
+{"key":"option_Transitions","value":"禁用pinedebug过渡"},
+{"key":"option_BaldiTV","value":"Baldi TV播报事件"},
+
+{"key":"option_pause_Introduction","value":"启用时, 游戏将在你使用debug时暂停"},
+{"key":"option_Transitions_Introduction","value":"启用时, 打开debug界面时不会使用过渡效果"},
+{"key":"option_pause_BaldiTV_Introduction","value":"启用时, BaldiTV会显示事件开始"},
+
+{"key":"themes","value":"PineDebug\n主题"},
+{"key":"themes_blue","value":"卡纳尔蓝"},
+{"key":"themes_Template","value":"模板主题"},
+
+{"key":"theme_auther_Introduction","value":"作者: "},
+
+    {"key":"ChallageJar","value":"注释"},
+
+{"key":"CJ_Invasion","value":"失败的实验"},
+{"key":"CJ_Locked","value":"锁住的门"},
+{"key":"CJ_Robbing","value":"强盗"},
+{"key":"CJ_Placeholder","value":"占位符"},
+{"key":"CJ_Normal","value":"普通"},
+{"key":"CJ_Hard","value":"困难"},
+
+    {"key":"NULL_Options","value":"注释"},
+{"key":"NULL_Ambience","value":"黑暗氛围"},
+{"key":"NULL_Characters","value":"其他角色"},
+{"key":"NULL_AllEvents","value":"开启所有事件"},
+{"key":"NULL_DisableResultsTV","value":"关闭结果电视"},
+{"key":"NULL_LightGlitch","value":"动态光照"},
+{"key":"NULL_GameCrash","value":"游戏崩溃"},
+{"key":"NULL_ExtraFloors","value":"额外楼层(F4和F5)"},
+{"key":"NULL_ParryToggle","value":"NULL防御"},
+{"key":"NULL_ProjectilesToggle","value":"只有我的投掷物"},
+{"key":"NULL_HealthButton","value":"血量: "},
+
+{"key":"NULL_Ambience_Tooltip","value":"学校内没有光照. 播放悬疑的背景环境音轨.\n<color=#008000ff>默认为开启."},
+{"key":"NULL_Characters_Tooltip","value":"哦不! Null叫来了其他角色帮忙！\n<color=#008000ff>默认为关闭."},
+{"key":"NULL_AllEvents_Tooltip","value":"不! 所有随机事件同时发生! \n<color=#008000ff>默认为关闭."},
+{"key":"NULL_DisableResultsTV_Tooltip","value":"启用后, 电梯中的得分屏幕将被隐藏并跳过动画.\n<color=#008000ff>默认为开启."},
+{"key":"NULL_LightGlitch_Tooltip","value":"启用后, Boss附近的灯光会闪烁.\n<color=#008000ff>默认为关闭."},
+{"key":"NULL_GameCrash_Tooltip","value":"如果启用, 被NULL抓到时会强制关闭游戏.\n<color=#008000ff>默认为开启."},
+{"key":"NULL_ExtraFloors_Tooltip","value":"在Boss战前增加两个额外楼层（F4和F5）.\n<color=#008000ff>默认为关闭."},
+{"key":"NULL_ParryToggle_Tooltip","value":"NULL可以防御苏打水和投掷物..\n概率随层数和笔记本上升, 范围为25%至75%.\n<color=#008000ff>Default is false."},
+{"key":"NULL_ProjectilesToggle_Tooltip","value":"仅使用投掷物(Projectiles)文件夹里的图片\n如果没有正常加载, 则使用标准投掷物.\n<color=#008000ff>默认为关闭."},
+{"key":"NULL_HealthButton_Tooltip","value":"点击自定义输入血量 (1-1000000).\n<color=#008000ff>默认为10"},
+{"key":"NULL_ScrollHint","value":"使用鼠标滚轮翻阅"},
+
+{"key":"NULL_NULL_EditorDesc","value":"头号敌人."},
+{"key":"NULL_NULLGlitch_EditorDesc","value":"一个故障的变体."},
+{"key":"NULL_ProjectileTool_EditorTitle","value":"抛射物出生点"},
+{"key":"NULL_ProjectileTool_EditorDesc","value":"将投射物放置于所需位置！"},
+
+
+    {"key":"texture_options","value":"注释"},
+{"key":"Texture_options_title","value":"材质包"},
+{"key":"notexture","value":"未安装材质包!"},
+{"key":"author","value":"作者:"},
+
+
+
+{"key":"End", "value":"qingshuruwenben."}]}

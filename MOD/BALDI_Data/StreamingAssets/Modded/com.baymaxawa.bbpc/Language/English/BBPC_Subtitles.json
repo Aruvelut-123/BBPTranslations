@@ -1,0 +1,216 @@
+{
+    "items": [
+        {
+            "key": "Comment BBPC Menu start here",
+            "value": "COMMENT"
+        },
+        {
+            "key": "BBPC_Menu_UpdateAvailable",
+            "value": "BB+ Chinese Mod\nNew update avaliable!"
+        },
+        {
+            "key": "BBPC_Menu_ModInfo",
+            "value": "BB+ Chinese Mod V1.18.9"
+        },
+        {
+            "key": "Comment BBPC About start here",
+            "value": "COMMENT"
+        },
+        {
+            "key": "BBPC_About_ModWebsiteButtonText",
+            "value": "Mod Website"
+        },
+        {
+            "key": "BBPC_About_ModReportButtonText",
+            "value": "Report Mod Bugs"
+        },
+        {
+            "key": "Comment BBPC Socials start here",
+            "value": "COMMENT"
+        },
+        {
+            "key": "BBPC_Menu_QQGroup",
+            "value": "QQ Group"
+        },
+        {
+            "key": "BBPC_Menu_GameBanana",
+            "value": "GameBanana"
+        },
+        {
+            "key": "BBPC_Menu_Itch",
+            "value": "Itch"
+        },
+        {
+            "key": "BBPC_Menu_Github",
+            "value": "Github"
+        },
+        {
+            "key": "BBPC_Menu_YouTube",
+            "value": "YouTube"
+        },
+        {
+            "key": "BBPC_Menu_Bilibili",
+            "value": "Bilibili"
+        },
+        {
+            "key": "Comment BBPC Options text start here",
+            "value": "COMMENT"
+        },
+        {
+            "key": "BBPC_Options_Title",
+            "value": "Multi-Lang\nSettings"
+        },
+        {
+            "key": "BBPC_LangTip",
+            "value": "Please select the language\nyou want on top."
+        },
+        {
+            "key": "BPPC_Apply_Tooltip",
+            "value": "Apply and restart"
+        },
+        {
+            "key": "BBPC_LangName",
+            "value": "English"
+        },
+        {
+            "key": "BBPC_ToggleTexture",
+            "value": "Enable Texture Replacement"
+        },
+        {
+            "key": "BBPC_LangNotice",
+            "value": "Notice:\nTraditional Chinese translation is still in the testing state!\nLook forward to any translation error reports!"
+        },
+        {
+            "key": "Comment BBPC Watermark text start here",
+            "value": "COMMENT"
+        },
+        {
+            "key": "BBPC_Watermark_Dev",
+            "value": "Using Development Version\nDo not disturb this!"
+        },
+        {
+            "key": "BBPC_Watermark_Beta",
+            "value": "Using Alpha Version\nMay contains translation mistake,\nrobot translations and several bugs!"
+        },
+        {
+            "key": "BBPC_Watermark_Alpha",
+            "value": "Using Beta Version\nMay contains several translation\nmistake and several bugs!"
+        },
+        {
+            "key": "Comment BBPC Updater start here",
+            "value": "COMMENT"
+        },
+        {
+            "key": "BBPC_Menu_Reminder",
+            "value": "Don't forget to check for updates!"
+        },
+        {
+            "key": "BBPC_Menu_RestartRequired",
+            "value": "Restart required"
+        },
+        {
+            "key": "BBPC_Update_Title",
+            "value": "New update available"
+        },
+        {
+            "key": "BBPC_Update_LatestTitle",
+            "value": "You are up to date"
+        },
+        {
+            "key": "BBPC_Update_DownloadingTitle",
+            "value": "Downloading update"
+        },
+        {
+            "key": "BBPC_Update_ErrorTitle",
+            "value": "Update failed"
+        },
+        {
+            "key": "BBPC_Update_RestartTitle",
+            "value": "Restart required"
+        },
+        {
+            "key": "BBPC_Update_CurrentVersion",
+            "value": "Current version"
+        },
+        {
+            "key": "BBPC_Update_NewVersion",
+            "value": "New version"
+        },
+        {
+            "key": "BBPC_Update_PendingVersion",
+            "value": "Pending version"
+        },
+        {
+            "key": "BBPC_Update_RestartVersion",
+            "value": "Settings changed; restart to apply them"
+        },
+        {
+            "key": "BBPC_Update_RestartBody",
+            "value": "The update or language settings are ready. Restart the game to apply the changes."
+        },
+        {
+            "key": "BBPC_Update_DownloadingBody",
+            "value": "Please wait while the update is downloaded and verified."
+        },
+        {
+            "key": "BBPC_Update_NotesHeader",
+            "value": "Notes"
+        },
+        {
+            "key": "BBPC_Update_ReleaseNotes",
+            "value": "Release notes"
+        },
+        {
+            "key": "BBPC_Update_ErrorBody",
+            "value": "The update failed. Please try again later."
+        },
+        {
+            "key": "BBPC_Update_ErrorRetry",
+            "value": "Retry the download or update later."
+        },
+        {
+            "key": "BBPC_Update_NoNotes",
+            "value": "This release has no release notes."
+        },
+        {
+            "key": "BBPC_Update_NoUpdateBody",
+            "value": "No update is currently available."
+        },
+        {
+            "key": "BBPC_Update_Checking",
+            "value": "Checking for updates..."
+        },
+        {
+            "key": "BBPC_Update_CheckAgain",
+            "value": "Check again"
+        },
+        {
+            "key": "BBPC_Update_Back",
+            "value": "Back"
+        },
+        {
+            "key": "BBPC_Update_Now",
+            "value": "Update now"
+        },
+        {
+            "key": "BBPC_Update_Later",
+            "value": "Later"
+        },
+        {
+            "key": "BBPC_Update_Retry",
+            "value": "Retry update"
+        },
+        {
+            "key": "BBPC_Update_RestartNow",
+            "value": "Restart now"
+        },
+        {
+            "key": "BBPC_Update_RestartLater",
+            "value": "Restart later"
+        },
+        {
+            "key": "BBPC_Update_RestartError",
+            "value": "Automatic restart failed. Exit and restart the game manually."
+        }
+    ]
+}

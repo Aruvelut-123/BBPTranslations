@@ -1,0 +1,41 @@
+{
+    "pages": [
+        {
+            "text": [
+                "<b>BB+ Translation Pack</b>",
+                "\n",
+                "Mod / Installer:",
+                "Baymaxawa",
+                "Text / Texture Localization:",
+                "MMZ"
+            ]
+        },
+        {
+            "text": [
+                "<b>BB+ Translation Pack</b>",
+                "\n",
+                "Translation Polish: 馒\n",
+                "TMP Font Creation: cgq\n",
+                "BBX Translation: NULL\n",
+                "Special Thanks: ChatGPT, Deepseek",
+                "Used project: TWGSRussifier, XUnity.AutoTranslator"
+            ]
+        },
+        {
+            "text": [
+                "<b>BB+ Translation Pack</b>",
+                "\n",
+                "Thanks for everyone in the QQ group for help testing!",
+                "We cannot get this furture without you guys!"
+            ]
+        },
+        {
+            "text": [
+                "<b>BB+ Translation Pack</b>",
+                "<b>Sponsers (From AFDian):</b>",
+                "\n",
+                "{AFDIAN_SPONSERS}"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,39 @@
+{"items":[
+
+{"key":"pinedebugtheme_carnellblue","value":"卡内尔蓝"},
+{"key":"pinedebugdebugger_gridpos","value":"网格位置"},
+{"key":"pinedebugdebugger_playerdir","value":"面朝方向"},
+{"key":"pinedebugdebugger_playerentityfrozen","value":"已冻结"},
+{"key":"pinedebugdebugger_playertriggerdisabled","value":"触发器已禁用"},
+{"key":"pinedebugdebugger_playerentityoverwritten","value":"已覆盖"},
+
+{"key":"pinedebug_npcsbutton","value":"角色"},
+{"key":"pinedebug_itemsbutton","value":"物品"},
+{"key":"pinedebug_randomeventsbutton","value":"事件"},
+{"key":"pinedebug_playersettingsbutton","value":"玩家设置"},
+{"key":"pinedebug_stickersbutton","value":"贴纸"},
+{"key":"pinedebug_stupidcasualsbutton","value":"激怒角色"},
+{"key":"pinedebug_levelselectbutton","value":"楼层"},
+{"key":"pinedebug_timeoutrandomevent", "value":"超时"},
+
+{"key":"pinedebug_noclipbutton","value":"穿墙"},
+{"key":"pinedebug_playertriggerbutton","value":"玩家触发器"},
+{"key":"pinedebug_antibaldideath","value":"免疫Baldi死亡"},
+{"key":"pinedebug_playerdebuginfo","value":"显示玩家调试信息"},
+{"key":"pinedebug_playerspeed","value":"玩家速度 "},
+{"key":"pinedebug_infitems","value":"无限物品"},
+{"key":"pinedebug_clearinventory","value":"清空物品栏"},
+{"key":"pinedebug_fillmap","value":"填满地图"},
+{"key":"pinedebug_setelvpower","value":"设置生命数量"},
+{"key":"pinedebug_addnotebooks","value":"添加笔记本"},
+{"key":"pinedebug_addpoints","value":"添加积分"},
+
+{"key":"pinedebug_deathofall","value":"/kill @e"},
+{"key":"pinedebug_angerpomps","value":"激怒所有Pomp"},
+{"key":"pinedebug_upsetdrreflexes","value":"激怒所有Dr.Reflexes"},
+{"key":"pinedebug_destroyallwindows","value":"打碎所有窗户"},
+{"key":"pinedebug_jealousartsandcrafters","value":"让所有袜子嫉妒"},
+
+{"key":"pinedebug_randomizeseed","value":"随机化种子"},
+{"key":"pinedebug_endlessmodelevels","value":"无尽模式楼层"}
+]}

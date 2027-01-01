@@ -1,0 +1,16 @@
+{
+    "items": [
+        {
+            "key": "Ed_Tool_room_mrspompclass_Title",
+            "value": "Mrs. Pomp 的教室"
+        },
+        {
+            "key": "Ed_Tool_room_mrspompclass_Desc",
+            "value": "Mrs. Pomp 上课的教室！请确保你不会迟到，否则……"
+        },
+        {
+            "key": "Door_MrsPomp",
+            "value": "Mrs. Pomp 的教室"
+        }
+    ]
+}

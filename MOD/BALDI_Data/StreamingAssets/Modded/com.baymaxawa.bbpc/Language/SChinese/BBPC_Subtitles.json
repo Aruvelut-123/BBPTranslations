@@ -1,0 +1,508 @@
+{
+    "items": [
+        {
+            "key": "Comment BBPC Pause start here",
+            "value": "COMMENT"
+        },
+        {
+            "key": "BBPC_Pause_ResumeButton",
+            "value": "继续"
+        },
+        {
+            "key": "BBPC_Pause_QuitButton",
+            "value": "退出"
+        },
+        {
+            "key": "BBPC_Pause_SeedButton",
+            "value": "种子号:"
+        },
+        {
+            "key": "BBPC_Pause_OptionsButton",
+            "value": "设置"
+        },
+        {
+            "key": "BBPC_Pause_PauseLabel",
+            "value": "暂停菜单?!?!"
+        },
+        {
+            "key": "Comment BBPC Menu start here",
+            "value": "COMMENT"
+        },
+        {
+            "key": "BBPC_Menu_TestMapText",
+            "value": "测试地图"
+        },
+        {
+            "key": "BBPC_Menu_TestMapText_1",
+            "value": "测试地图2"
+        },
+        {
+            "key": "BBPC_Menu_Reminder",
+            "value": "不要忘记检查更新哦!"
+        },
+        {
+            "key": "BBPC_Menu_UpdateAvailable",
+            "value": "BB+中文翻译\n发现新版本!"
+        },
+        {
+            "key": "BBPC_Menu_ModInfo",
+            "value": "汉化模组 V1.18.9"
+        },
+        {
+            "key": "BBPC_Menu_EndlessMapText",
+            "value": "选择一种无尽地图!!"
+        },
+        {
+            "key": "BBPC_Menu_MapperButtonText",
+            "value": "<size=23>打开控制映射器</size>"
+        },
+        {
+            "key": "BBPC_Menu_SteamInputText",
+            "value": "打开Steam映射面板"
+        },
+        {
+            "key": "BBPC_Menu_SteamDescText",
+            "value": "Steam 输入当前处于打开状态, 因此必须使用 Steam 控制映射器重新映射您的控制器. 如果您不想使用 Steam 输入, 可以通过访问 Steam 库中的游戏属性菜单来禁用它."
+        },
+        {
+            "key": "BBPC_Menu_SaveErrorText",
+            "value": "不好了! 看起来这个保存文件<color=red><b>丢失</color></b>或<b><color=red>损坏</b></color>了! 你很生气, 对吗?\n\n请<color=yellow>创建一个新账户</color>, 并使用<b>主菜单-关于里的关于页面中的\"报告错误\"链接报告此事件</b>.\n\n对于给您带来的不便深表歉意.\n\n按<color=yellow>任意键</color>继续."
+        },
+        {
+            "key": "Comment BBPC About start here",
+            "value": "COMMENT"
+        },
+        {
+            "key": "BBPC_About_DevUpdateTitle",
+            "value": "开发者留言!"
+        },
+        {
+            "key": "BBPC_About_DevUpdateText",
+            "value": "你们好Baldi's Basics的粉丝们!\n\n感谢您游玩0.14版本. 之前更新说的0.14和小版本都主要都是小更新和修bug. 这些小更新会不定期的推出, 因为我大部分的精力都是在开发1.0版本上!\n\n1.0不会马上就出, 但是我会尽力让等待都是值得的! 在此之间, 你可以看看下面的更新日志/开发日志的选项了解详情.\n\n-Micah McGonigal, 2026年11月"
+        },
+        {
+            "key": "BBPC_About_CreditsText",
+            "value": "制作组"
+        },
+        {
+            "key": "BBPC_About_WebsiteButtonText",
+            "value": "Basically Games\n<b>游戏官网</b>"
+        },
+        {
+            "key": "BBPC_About_DevlogsButtonText",
+            "value": "<b>更新日志/开发日志</b>"
+        },
+        {
+            "key": "BBPC_About_BugsButtonText",
+            "value": "<b>报告错误</b>"
+        },
+        {
+            "key": "BBPC_About_SaveFolderButtonText",
+            "value": "<b>打开存档\n文件夹\n<size=60%><color=red>(小心! 在此处更改\n文件可能会\n导致数据丢失!)</b>"
+        },
+        {
+            "key": "BBPC_About_ModWebsiteButtonText",
+            "value": "模组官网"
+        },
+        {
+            "key": "BBPC_About_ModReportButtonText",
+            "value": "报告模组错误"
+        },
+        {
+            "key": "Comment BBPC Tutorial start here",
+            "value": "COMMENT"
+        },
+        {
+            "key": "BBPC_Tutorial_DefaultCanvas",
+            "value": "<b><size=35>教程结束</b></size>\n哇, 你学到了很多东西, 但我们的游戏才刚刚开始! 你肯定会在和我,Baldi玩躲猫猫时学到更多东西!\n\n准备好愉快的玩耍吧!"
+        },
+        {
+            "key": "Comment BBPC Credits start here",
+            "value": "COMMENT"
+        },
+        {
+            "key": "BBPC_Credits_ThankYouText",
+            "value": "感谢您的参与, 也感谢所有众筹的人!\n\n现在将显示一些顶级支持者, 然后是所有支持者的列表. 您可以使用\n箭头键更快地向任何方向滚动列表!"
+        },
+        {
+            "key": "BBPC_Credits_SoundsFromText",
+            "value": "一些声音来源于:\nWarner Bros. Sound Effects Library\nImpact Effects 2 Sound Effects Library\nFilmCow Royalty Free Sound Effects Libraries"
+        },
+        {
+            "key": "BBPC_Credits_WarnerDisclaimerText",
+            "value": "Baldi's Basics Plus 不受 WARNER BROS. ENTERTAINMENT INC. 或其附属公司的赞助或附属.\"WARNER BROS. SOUND EFFECTS LIBRARY\"是WARNER BROS. ENTERTAINMENT INC.或其附属公司在美国和其他地方的商标或注册商标."
+        },
+        {
+            "key": "BBPC_Credits_TestingFeedbackText",
+            "value": "测试, 反馈和其他设计:\nJoshua Valent"
+        },
+        {
+            "key": "BBPC_Credits_TutorialsText",
+            "value": "对我很有用的教程:\nCatlike Coding的迷宫教程\nSebastian Lague的A*教程"
+        },
+        {
+            "key": "BBPC_Credits_OtherTestersText",
+            "value": "其他测试者\nPadre Snowmizzle, LiNX 4, Dave Microwaves Games and JayskiBeanx"
+        },
+        {
+            "key": "BBPC_Credits_VoicesText",
+            "value": "配音:\nCady Bradshaw - Mrs. Pomp, Johnny\nPadre Snowmizzle - Beans"
+        },
+        {
+            "key": "BBPC_Credits_ArtistsText",
+            "value": "画师:\nPadre Snowmizzle - Beans\nCaleb Hall - Basically Games的Logo"
+        },
+        {
+            "key": "BBPC_Credits_MusicText",
+            "value": "音乐:\n众筹视频原声 - Cady Bradshaw"
+        },
+        {
+            "key": "BBPC_Credits_SpecialThanksText",
+            "value": "特别感谢:\n我的朋友和我的家人!\nPhatMojo\n所有玩过游戏的创作者!"
+        },
+        {
+            "key": "BBPC_Credits_BibleVerseText",
+            "value": "\"所以, 无论你吃喝, 无论做什么, 都要为荣耀上帝而行.\"\n- 1 Corinthians 10:31"
+        },
+        {
+            "key": "BBPC_Credits_ToolsText",
+            "value": "使用软件:\nVisual Studio\nGIMP, Anim8or, Photoshop, TexturePacker\nAudacity, FL Studio, Reaper, MIDI Editor"
+        },
+        {
+            "key": "BBPC_Credits_AssetsText",
+            "value": "使用插件:\nRewired, Maestro,\nUmodeler, Volumetric Audio,\nSteamworks.NET"
+        },
+        {
+            "key": "BBPC_Credits_OpenSourceText",
+            "value": "使用开源代码:\nUnityCipher\nSebLague Pathfinding\n"
+        },
+        {
+            "key": "BBPC_Credits_LicenseText",
+            "value": "可以在游戏目录的BALDI_DATA\\StreamingAssets下找到开源代码的许可证书"
+        },
+        {
+            "key": "BBPC_Credits_MainTitleText",
+            "value": "Baldi's Basics Plus\n作者: Micah McGonigal\n\n使用Unity引擎制作"
+        },
+        {
+            "key": "BBPC_Credits_UnityDisclaimerText",
+            "value": "Baldi's Basics Plus不由Unity Technologies或其附属公司赞助或附属. \"Unity\"是Unity Technologies或其附属公司在美国和其他地方的商标或注册商标."
+        },
+        {
+            "key": "Comment BBPC Elevator start here",
+            "value": "COMMENT"
+        },
+        {
+            "key": "BBPC_Elevator_ResultsText",
+            "value": "结果:"
+        },
+        {
+            "key": "BBPC_Elevator_TimeText",
+            "value": "时间:"
+        },
+        {
+            "key": "BBPC_Elevator_YTPText",
+            "value": "赚取的积分:"
+        },
+        {
+            "key": "BBPC_Elevator_TotalText",
+            "value": "总积分:"
+        },
+        {
+            "key": "BBPC_Elevator_StickerText",
+            "value": "贴纸奖励:"
+        },
+        {
+            "key": "BBPC_Elevator_GradeText",
+            "value": "当前等级:"
+        },
+        {
+            "key": "BBPC_Elevator_MultiplierText",
+            "value": "倍数加成:"
+        },
+        {
+            "key": "BBPC_Elevator_TimeBonusText",
+            "value": "时间奖励!"
+        },
+        {
+            "key": "BBPC_Elevator_GradeBonusText",
+            "value": "等级奖励!"
+        },
+        {
+            "key": "BBPC_Elevator_TimeBonusValue",
+            "value": "积分"
+        },
+        {
+            "key": "BBPC_Elevator_GradeBonusValue",
+            "value": "积分"
+        },
+        {
+            "key": "BBPC_GeneratorError_Text",
+            "value": "关卡生成器错误!\n\n请在 STEAM 论坛上提交错误报告\n\n包括种子(右上角)和关卡 楼层(顶部中间)"
+        },
+        {
+            "key": "Comment BBPC Floors start here",
+            "value": "COMMENT"
+        },
+        {
+            "key": "BBPC_Floor_Level1",
+            "value": "1层"
+        },
+        {
+            "key": "BBPC_Floor_Level2",
+            "value": "2层"
+        },
+        {
+            "key": "BBPC_Floor_Level3",
+            "value": "3层"
+        },
+        {
+            "key": "BBPC_Floor_Level4",
+            "value": "4层"
+        },
+        {
+            "key": "BBPC_Floor_Level5",
+            "value": "5层"
+        },
+        {
+            "key": "BBPC_Floor_Ending",
+            "value": "耶!"
+        },
+        {
+            "key": "BBPC_Floor_Pitstop",
+            "value": "商店"
+        },
+        {
+            "key": "BBPC_Floor_Tutorial",
+            "value": "教程"
+        },
+        {
+            "key": "BBPC_Floor_Endless_Factory_Large",
+            "value": "无尽"
+        },
+        {
+            "key": "BBPC_Floor_Endless_Factory_Medium",
+            "value": "无尽"
+        },
+        {
+            "key": "BBPC_Floor_Endless_Laboratory_Large",
+            "value": "无尽"
+        },
+        {
+            "key": "BBPC_Floor_Endless_Laboratory_Medium",
+            "value": "无尽"
+        },
+        {
+            "key": "BBPC_Floor_Endless_Maintenance_Large",
+            "value": "无尽"
+        },
+        {
+            "key": "BBPC_Floor_Endless_Maintenance_Medium",
+            "value": "无尽"
+        },
+        {
+            "key": "BBPC_Floor_Endless_Schoolhouse_Large",
+            "value": "无尽"
+        },
+        {
+            "key": "BBPC_Floor_Endless_Schoolhouse_Medium",
+            "value": "无尽"
+        },
+        {
+            "key": "BBPC_Floor_Endless_Schoolhouse_Small",
+            "value": "无尽"
+        },
+        {
+            "key": "BBPC_Floor_EndlessPremade",
+            "value": "无尽"
+        },
+        {
+            "key": "BBPC_Floor_SpeedyChallenge",
+            "value": "挑1"
+        },
+        {
+            "key": "BBPC_Floor_StealthyChallenge",
+            "value": "挑2"
+        },
+        {
+            "key": "BBPC_Floor_GrappleChallenge",
+            "value": "挑3"
+        },
+        {
+            "key": "Comment BBPC Endless Map Overview start here",
+            "value": "COMMENT"
+        },
+        {
+            "key": "BBPC_Floor_EndlessName_Schoolhouse_Small",
+            "value": "小型 学校"
+        },
+        {
+            "key": "BBPC_Floor_EndlessName_Schoolhouse_Medium",
+            "value": "中型 学校"
+        },
+        {
+            "key": "BBPC_Floor_EndlessName_Schoolhouse_Large",
+            "value": "大型 学校"
+        },
+        {
+            "key": "BBPC_Floor_EndlessName_Factory_Medium",
+            "value": "中型 工厂"
+        },
+        {
+            "key": "BBPC_Floor_EndlessName_Factory_Large",
+            "value": "大型 工厂"
+        },
+        {
+            "key": "BBPC_Floor_EndlessName_Maintenance_Medium",
+            "value": "中型 维修室"
+        },
+        {
+            "key": "BBPC_Floor_EndlessName_Maintenance_Large",
+            "value": "大型 维修室"
+        },
+        {
+            "key": "BBPC_Floor_EndlessName_Laboratory_Medium",
+            "value": "中型 实验室"
+        },
+        {
+            "key": "BBPC_Floor_EndlessName_Laboratory_Large",
+            "value": "大型 实验室"
+        },
+        {
+            "key": "Comment BBPC Laboratory start here",
+            "value": "COMMENT"
+        },
+        {
+            "key": "BBPC_RoomLabel_0",
+            "value": "选择传送目的地\n\n\n2 3 4"
+        },
+        {
+            "key": "BBPC_RoomLabel_1",
+            "value": "选择传送目的地\n\n\n1 3 4"
+        },
+        {
+            "key": "BBPC_RoomLabel_2",
+            "value": "选择传送目的地\n\n\n1 2 4"
+        },
+        {
+            "key": "BBPC_RoomLabel_3",
+            "value": "选择传送目的地\n\n\n1 2 3"
+        },
+        {
+            "key": "BBPC_PST_HNT_Zone2",
+            "value": "您当前处于\n\n\n\n<size=10>\n</size>号区域!!!!!!!!"
+        },
+        {
+            "key": "Comment BBPC Socials start here",
+            "value": "COMMENT"
+        },
+        {
+            "key": "BBPC_Menu_QQGroup",
+            "value": "QQ 群"
+        },
+        {
+            "key": "BBPC_Menu_GameBanana",
+            "value": "GameBanana"
+        },
+        {
+            "key": "BBPC_Menu_Itch",
+            "value": "Itch"
+        },
+        {
+            "key": "BBPC_Menu_Github",
+            "value": "Github"
+        },
+        {
+            "key": "BBPC_Menu_YouTube",
+            "value": "YouTube"
+        },
+        {
+            "key": "BBPC_Menu_Bilibili",
+            "value": "哔哩哔哩"
+        },
+        {
+            "key": "Comment BBPC Endless start here",
+            "value": "COMMENT"
+        },
+        {
+            "key": "BBPC_Endless_Text",
+            "value": "最终得分:"
+        },
+        {
+            "key": "BBPC_Endless_Score",
+            "value": "\n\n你在列表里获得第\n名!\n\n可喜可贺!"
+        },
+        {
+            "key": "Comment BBPC Ending start here",
+            "value": "COMMENT"
+        },
+        {
+            "key": "BBPC_EndingError_Text",
+            "value": "BALDI_ENDING.EXE遇到了一些错误:\n\n18 - 没有完成\n153 - 使用中的占位符\n99 - 看起来根本不真实的假错误\n\n请阅读 [未找到该文件] 了解更多信息."
+        },
+        {
+            "key": "Comment BBPC Challenges start here",
+            "value": "COMMENT"
+        },
+        {
+            "key": "BBPC_ChallengeWin_Text",
+            "value": "哇!!!你居然做到了!! Baldi给你竖一个大拇指并祝你更上一层楼, 看看你是否能赢得所有挑战!"
+        },
+        {
+            "key": "Comment BBPC Additional Captions start here",
+            "value": "COMMENT"
+        },
+        {
+            "key": "Vfx_BAL_AllNotebooks_2_Additional",
+            "value": "本笔记本!"
+        },
+        {
+            "key": "Vfx_NoL_MinutesLeft_Additional",
+            "value": "剩余时间."
+        },
+        {
+            "key": "Comment BBPC Options text start here",
+            "value": "COMMENT"
+        },
+        {
+            "key": "BBPC_Options_Title",
+            "value": "多语言设置"
+        },
+        {
+            "key": "BBPC_LangTip",
+            "value": "请选择想要使用的语言"
+        },
+        {
+            "key": "BPPC_Apply_Tooltip",
+            "value": "应用并退出"
+        },
+        {
+            "key": "BBPC_LangName",
+            "value": "简体中文"
+        },
+        {
+            "key": "BBPC_ToggleTexture",
+            "value": "启用贴图替换"
+        },
+        {
+            "key": "BBPC_LangNotice",
+            "value": ""
+        },
+        {
+            "key": "Comment BBPC Watermark text start here",
+            "value": "COMMENT"
+        },
+        {
+            "key": "BBPC_Watermark_Dev",
+            "value": "正在使用开发版\n请勿发布此版本!"
+        },
+        {
+            "key": "BBPC_Watermark_Beta",
+            "value": "正在使用 Alpha 版\n可能会有翻译错误、机翻和些许 bug!"
+        },
+        {
+            "key": "BBPC_Watermark_Alpha",
+            "value": "正在使用 Beta 版\n可能会有少量翻译错误和些许 bug!"
+        }
+    ]
+}

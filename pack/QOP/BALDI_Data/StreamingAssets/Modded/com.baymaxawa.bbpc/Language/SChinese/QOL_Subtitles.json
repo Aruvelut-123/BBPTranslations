@@ -1,0 +1,8 @@
+{"items":[
+{"key":"QOP_HUD_ELEVATORS","value":"部电梯"},
+{"key":"QOP_USE_MOUSE_WHEEL","value":"使用鼠标滚轮滚动"},
+{"key":"QOP_RESTART","value":"重新开始"},
+{"key":"QOP_RESTART_CONFIRM","value":"是否重新开始关卡?\n<b><color=red>这会损失一条命!</color></b>"},
+{"key":"QOP_SEED_COPIED","value":"种子已复制!"},
+{"key":"QOP_PAUSED_WITHOUT_SCREEN","value":"游戏已在后台暂停\n按暂停键取消暂停"}
+]}
