@@ -59,6 +59,11 @@
 {"key":"Ed_Menu_ComingSoon","value":"敬请期待!"},
 {"key":"Ed_Menu_StoreItemCount","value":"商店物品数量:"},
 
+{"key":"Ed_ColorPicker_Generic","value":"选择个颜色:"},
+{"key":"Ed_ColorPicker_MinLightLevel","value":"最小灯光颜色:"},
+{"key":"Ed_ColorPicker_LightColor","value":"灯光颜色:"},
+{"key":"Ed_ColorPicker_SkyboxColor","value":"天空盒颜色:"},
+
 {"key":"Ed_Menu_ElevatorTitle","value":"电梯楼层文字:"},
 {"key":"Ed_Menu_InitialEventGap","value":"初始事件发生时间:"},
 {"key":"Ed_Menu_MinEventGap","value":"最小事件时间间隔:"},
@@ -522,8 +527,8 @@
 {"key": "Ed_RandomEvent_mysteryroom", "value": "神秘房间\n神秘房间出现!\n在里面放置任何你想要的东西!"},
 {"key":"Ed_RandomEvent_testprocedure","value":"测试事件\n所有测试门将在时间开始时关闭! (需要全局随机结构特别设置的门.)"},
 {"key": "Ed_RandomEvent_gravitychaos", "value": "重力混乱\n形状出现在学校周围, 翻转重力!\n不同重力下的NPC无法互动."},
-{"key": "Ed_RandomEvent_studentshuffle", "value": "学生混乱\n一大群学生从电梯涌入学校, \n推开他们路上的任何东西!"},
-{"key": "Ed_RandomEvent_balderdash", "value": "光头岩石\n光头岩石会出现在电梯处, 并压扁任何挡路的东西!"},
+{"key": "Ed_RandomEvent_studentshuffle", "value": "学生混乱\n一大群学生从幕布涌入学校, \n推开他们路上的任何东西!"},
+{"key": "Ed_RandomEvent_balderdash", "value": "光头岩石\n光头岩石会出现在幕布处, 并压扁任何挡路的东西!"},
 
 {"key": "Ed_Tool_technical_lightspot_Title", "value": "光点"},
 {"key": "Ed_Tool_technical_lightspot_Desc", "value": "<b>使用这个! </b>此灯光会自动匹配其所在关卡的颜色和预制体. 在编辑器中, 它始终显示为灯光组1."},

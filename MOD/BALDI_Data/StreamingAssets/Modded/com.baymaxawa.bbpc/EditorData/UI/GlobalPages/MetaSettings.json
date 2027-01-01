@@ -109,7 +109,7 @@
 			"anchorMax":"#center",
 			"font":"ComicSans12",
 			"color":[0,0,0],
-			"text":"还原缩略图为默认",
+			"text":"恢复缩略图",
 			"alignment":"Left",
 			"onPressed":"clearThumb",
 			"localized":false
